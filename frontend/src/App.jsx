@@ -56,7 +56,7 @@ import Sidebar from "./components/Sidebar";
 import Notifications from "./pages/Notifications";
 import SettingsPage from "./pages/Settings";
 
-const API = "http://localhost:5000/api/job-applications";
+const API = `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/job-applications`;
 
 const themes = [
   { id: "violet", name: "Midnight Violet", color: "#a36bff" },
@@ -965,5 +965,3 @@ function Loading() {
 }
 
 export default App;
-
-
