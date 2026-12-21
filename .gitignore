@@ -2,7 +2,15 @@ node_modules/
 .env
 .env.*
 !.env.example
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
 dist/
-build/
-coverage/
-.DS_Store
+
+# Local diagnostic files
+JobTrack_Diagnostics.txt
+JobTrack_Status.txt
